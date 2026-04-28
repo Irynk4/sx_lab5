@@ -1,0 +1,17 @@
+# Reading C:/altera/91/modelsim_ase/tcl/vsim/pref.tcl 
+# Loading project test
+# reading C:\altera\91\modelsim_ase\win32aloem/../modelsim.ini
+# Loading project lab5_Berezh
+# Compile of lab5.v was successful.
+# Load canceled
+# Compile of lab5.v was successful.
+# Load canceled
+# Compile of lab5.v was successful.
+vsim work.demux_1to8_z_state
+# vsim work.demux_1to8_z_state 
+# Loading work.demux_1to8_z_state
+do C:/altera/91/modelsim_ase/examples/stim.do
+
+run 10ns
+run -all
+add wave sim:/demux_1to8_z_state/*
